@@ -1,0 +1,6 @@
+{
+  "ProjectType": "Function",
+  "Name": "PublishToGitHub",
+  "Description": null,
+  "MainFile": null
+}

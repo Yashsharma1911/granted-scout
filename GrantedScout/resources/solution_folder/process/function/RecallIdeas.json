@@ -1,0 +1,41 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "RecallIdeas",
+    "kind": "process",
+    "type": "function",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "393bbd8d-f5c7-4718-a236-e8a58dfdb75c",
+    "isOverridable": true,
+    "dependencies": [
+      {
+        "kind": "package",
+        "name": "RecallIdeas"
+      }
+    ],
+    "runtimeDependencies": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "type": "Function",
+      "name": "RecallIdeas",
+      "package": {
+        "key": "de7ff33f-7d62-4f86-9c0f-5e1c23899e10"
+      },
+      "targetFrameworkValue": "Portable",
+      "retentionAction": "Delete",
+      "retentionPeriod": 30,
+      "staleRetentionAction": "Delete",
+      "staleRetentionPeriod": 180,
+      "entryPoints": "{\n  \"$schema\": \"https://cloud.uipath.com/draft/2024-12/entry-point\",\n  \"$id\": \"entry-points.json\",\n  \"entryPoints\": [\n    {\n      \"filePath\": \"content/functions/recall.ts\",\n      \"uniqueId\": \"e32b230c-f728-47ea-9638-82f5d8f15628\",\n      \"type\": \"function\",\n      \"input\": {\n        \"type\": \"object\",\n        \"properties\": {\n          \"limit\": {\n            \"type\": \"number\"\n          },\n          \"assets_folder\": {\n            \"type\": \"string\",\n            \"default\": \"\"\n          }\n        },\n        \"additionalProperties\": false\n      },\n      \"output\": {\n        \"type\": \"object\",\n        \"properties\": {\n          \"past_ideas\": {\n            \"type\": \"array\",\n            \"items\": {\n              \"type\": \"object\",\n              \"properties\": {\n                \"short_name\": {\n                  \"type\": \"string\"\n                },\n                \"one_liner\": {\n                  \"type\": \"string\"\n                },\n                \"category\": {\n                  \"type\": \"string\"\n                },\n                \"date\": {\n                  \"type\": \"string\"\n                }\n              },\n              \"required\": [\n                \"short_name\",\n                \"one_liner\",\n                \"category\",\n                \"date\"\n              ],\n              \"additionalProperties\": false\n            }\n          },\n          \"past_names\": {\n            \"type\": \"string\"\n          },\n          \"count\": {\n            \"type\": \"number\"\n          },\n          \"warning\": {\n            \"type\": \"string\"\n          },\n          \"profile\": {\n            \"type\": \"string\"\n          },\n          \"taste\": {\n            \"type\": \"string\"\n          }\n        },\n        \"required\": [\n          \"past_ideas\",\n          \"past_names\",\n          \"count\",\n          \"warning\",\n          \"profile\",\n          \"taste\"\n        ],\n        \"additionalProperties\": false\n      }\n    }\n  ]\n}",
+      "entryPointName": "content/functions/recall.ts",
+      "entryPointUniqueId": "e32b230c-f728-47ea-9638-82f5d8f15628"
+    },
+    "locks": [],
+    "key": "09a60dd7-0d7c-4efe-9cf3-c04d5e5b5ee5",
+    "files": []
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "ProjectType": "Function",
+  "Name": "CheckSetup",
+  "Description": "Reads the deployment settings (who gets the brief, where the library lives) and stops the night early with a clear message when setup is incomplete",
+  "MainFile": null
+}

@@ -1,0 +1,41 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "PublishToGitHub",
+    "kind": "process",
+    "type": "function",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "30563399-95d7-49c7-af24-98ed37dfd027",
+    "isOverridable": true,
+    "dependencies": [
+      {
+        "kind": "package",
+        "name": "PublishToGitHub"
+      }
+    ],
+    "runtimeDependencies": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "type": "Function",
+      "name": "PublishToGitHub",
+      "package": {
+        "key": "0a618df4-e520-48ae-87bf-98843f485720"
+      },
+      "targetFrameworkValue": "Portable",
+      "retentionAction": "Delete",
+      "retentionPeriod": 30,
+      "staleRetentionAction": "Delete",
+      "staleRetentionPeriod": 180,
+      "entryPoints": "{\n  \"$schema\": \"https://cloud.uipath.com/draft/2024-12/entry-point\",\n  \"$id\": \"entry-points.json\",\n  \"entryPoints\": [\n    {\n      \"filePath\": \"content/functions/publish.ts\",\n      \"uniqueId\": \"1ace77e6-fa39-48fe-aa7d-f0e3d3fab01e\",\n      \"type\": \"function\",\n      \"input\": {\n        \"type\": \"object\",\n        \"properties\": {\n          \"html\": {\n            \"type\": \"string\"\n          },\n          \"tool_name\": {\n            \"type\": \"string\"\n          },\n          \"idea\": {\n            \"type\": \"object\",\n            \"additionalProperties\": {}\n          },\n          \"runner_up\": {\n            \"type\": \"object\",\n            \"additionalProperties\": {}\n          },\n          \"runner_html\": {\n            \"type\": \"string\"\n          },\n          \"runner_summary\": {\n            \"type\": \"string\"\n          },\n          \"run_mode\": {\n            \"type\": \"string\"\n          },\n          \"path_prefix\": {\n            \"type\": \"string\"\n          },\n          \"assets_folder\": {\n            \"type\": \"string\",\n            \"default\": \"\"\n          }\n        },\n        \"required\": [\n          \"html\",\n          \"tool_name\"\n        ],\n        \"additionalProperties\": {}\n      },\n      \"output\": {\n        \"type\": \"object\",\n        \"properties\": {\n          \"url\": {\n            \"type\": \"string\"\n          },\n          \"path\": {\n            \"type\": \"string\"\n          },\n          \"commit_sha\": {\n            \"type\": \"string\"\n          },\n          \"id\": {\n            \"type\": \"string\"\n          },\n          \"catalog\": {\n            \"type\": \"string\"\n          },\n          \"runner_up_id\": {\n            \"type\": \"string\"\n          },\n          \"runner_up_url\": {\n            \"type\": \"string\"\n          }\n        },\n        \"required\": [\n          \"url\",\n          \"path\",\n          \"commit_sha\",\n          \"id\",\n          \"catalog\",\n          \"runner_up_id\",\n          \"runner_up_url\"\n        ],\n        \"additionalProperties\": false\n      }\n    }\n  ]\n}",
+      "entryPointName": "content/functions/publish.ts",
+      "entryPointUniqueId": "1ace77e6-fa39-48fe-aa7d-f0e3d3fab01e"
+    },
+    "locks": [],
+    "key": "be6bfe20-78a1-4c39-a6cd-f921c7f19a91",
+    "files": []
+  }
+}

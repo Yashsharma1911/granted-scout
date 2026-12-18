@@ -1,0 +1,23 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "GrantedFlow",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "2ab661f9-ca84-4693-934f-bd22fadde555",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "name": "GrantedFlow"
+    },
+    "locks": [],
+    "key": "1a42c12c-2f89-4f6c-acd3-ea334b8ad497",
+    "files": []
+  }
+}

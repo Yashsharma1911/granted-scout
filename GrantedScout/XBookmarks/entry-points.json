@@ -1,0 +1,210 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "$id": "entry-points.json",
+  "entryPoints": [
+    {
+      "filePath": "content/functions/read.ts",
+      "uniqueId": "479a0e75-0278-49d4-9a98-cf21236ce8c6",
+      "type": "function",
+      "input": {
+        "type": "object",
+        "properties": {
+          "max_results": {
+            "type": "number",
+            "default": 10
+          },
+          "assets_folder": {
+            "type": "string",
+            "default": ""
+          }
+        },
+        "additionalProperties": false
+      },
+      "output": {
+        "type": "object",
+        "properties": {
+          "candidates": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string"
+                },
+                "author": {
+                  "type": "string"
+                },
+                "text": {
+                  "type": "string"
+                },
+                "created_at": {
+                  "type": "string"
+                },
+                "metrics": {
+                  "type": "object",
+                  "properties": {
+                    "likes": {
+                      "type": "number"
+                    },
+                    "reposts": {
+                      "type": "number"
+                    },
+                    "replies": {
+                      "type": "number"
+                    }
+                  },
+                  "required": [
+                    "likes",
+                    "reposts",
+                    "replies"
+                  ],
+                  "additionalProperties": false
+                },
+                "links": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "url": {
+                        "type": "string"
+                      },
+                      "title": {
+                        "type": "string"
+                      },
+                      "description": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "url",
+                      "title",
+                      "description"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "images": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "url": {
+                        "type": "string"
+                      },
+                      "type": {
+                        "type": "string"
+                      },
+                      "alt": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "url",
+                      "type",
+                      "alt"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "quoted": {
+                  "type": "object",
+                  "properties": {
+                    "author": {
+                      "type": "string"
+                    },
+                    "text": {
+                      "type": "string"
+                    },
+                    "url": {
+                      "type": "string"
+                    },
+                    "links": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "url": {
+                            "type": "string"
+                          },
+                          "title": {
+                            "type": "string"
+                          },
+                          "description": {
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "url",
+                          "title",
+                          "description"
+                        ],
+                        "additionalProperties": false
+                      }
+                    },
+                    "images": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "url": {
+                            "type": "string"
+                          },
+                          "type": {
+                            "type": "string"
+                          },
+                          "alt": {
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "url",
+                          "type",
+                          "alt"
+                        ],
+                        "additionalProperties": false
+                      }
+                    }
+                  },
+                  "required": [
+                    "author",
+                    "text",
+                    "url",
+                    "links",
+                    "images"
+                  ],
+                  "additionalProperties": false
+                },
+                "has_media": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "id",
+                "url",
+                "author",
+                "text",
+                "created_at",
+                "metrics",
+                "links",
+                "images",
+                "has_media"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "count": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "candidates",
+          "count"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

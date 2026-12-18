@@ -1,0 +1,41 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "XBookmarks",
+    "kind": "process",
+    "type": "function",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "d5038bd1-578a-4b03-ae2f-c3830cd7bc0a",
+    "isOverridable": true,
+    "dependencies": [
+      {
+        "kind": "package",
+        "name": "XBookmarks"
+      }
+    ],
+    "runtimeDependencies": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "type": "Function",
+      "name": "XBookmarks",
+      "package": {
+        "key": "21e0a458-cba4-4ff1-850c-dd53bf00b18d"
+      },
+      "targetFrameworkValue": "Portable",
+      "retentionAction": "Delete",
+      "retentionPeriod": 30,
+      "staleRetentionAction": "Delete",
+      "staleRetentionPeriod": 180,
+      "entryPoints": "{\n  \"$schema\": \"https://cloud.uipath.com/draft/2024-12/entry-point\",\n  \"$id\": \"entry-points.json\",\n  \"entryPoints\": [\n    {\n      \"filePath\": \"content/functions/read.ts\",\n      \"uniqueId\": \"479a0e75-0278-49d4-9a98-cf21236ce8c6\",\n      \"type\": \"function\",\n      \"input\": {\n        \"type\": \"object\",\n        \"properties\": {\n          \"max_results\": {\n            \"type\": \"number\",\n            \"default\": 10\n          },\n          \"assets_folder\": {\n            \"type\": \"string\",\n            \"default\": \"\"\n          }\n        },\n        \"additionalProperties\": false\n      },\n      \"output\": {\n        \"type\": \"object\",\n        \"properties\": {\n          \"candidates\": {\n            \"type\": \"array\",\n            \"items\": {\n              \"type\": \"object\",\n              \"properties\": {\n                \"id\": {\n                  \"type\": \"string\"\n                },\n                \"url\": {\n                  \"type\": \"string\"\n                },\n                \"author\": {\n                  \"type\": \"string\"\n                },\n                \"text\": {\n                  \"type\": \"string\"\n                },\n                \"created_at\": {\n                  \"type\": \"string\"\n                },\n                \"metrics\": {\n                  \"type\": \"object\",\n                  \"properties\": {\n                    \"likes\": {\n                      \"type\": \"number\"\n                    },\n                    \"reposts\": {\n                      \"type\": \"number\"\n                    },\n                    \"replies\": {\n                      \"type\": \"number\"\n                    }\n                  },\n                  \"required\": [\n                    \"likes\",\n                    \"reposts\",\n                    \"replies\"\n                  ],\n                  \"additionalProperties\": false\n                },\n                \"links\": {\n                  \"type\": \"array\",\n                  \"items\": {\n                    \"type\": \"object\",\n                    \"properties\": {\n                      \"url\": {\n                        \"type\": \"string\"\n                      },\n                      \"title\": {\n                        \"type\": \"string\"\n                      },\n                      \"description\": {\n                        \"type\": \"string\"\n                      }\n                    },\n                    \"required\": [\n                      \"url\",\n                      \"title\",\n                      \"description\"\n                    ],\n                    \"additionalProperties\": false\n                  }\n                },\n                \"images\": {\n                  \"type\": \"array\",\n                  \"items\": {\n                    \"type\": \"object\",\n                    \"properties\": {\n                      \"url\": {\n                        \"type\": \"string\"\n                      },\n                      \"type\": {\n                        \"type\": \"string\"\n                      },\n                      \"alt\": {\n                        \"type\": \"string\"\n                      }\n                    },\n                    \"required\": [\n                      \"url\",\n                      \"type\",\n                      \"alt\"\n                    ],\n                    \"additionalProperties\": false\n                  }\n                },\n                \"quoted\": {\n                  \"type\": \"object\",\n                  \"properties\": {\n                    \"author\": {\n                      \"type\": \"string\"\n                    },\n                    \"text\": {\n                      \"type\": \"string\"\n                    },\n                    \"url\": {\n                      \"type\": \"string\"\n                    },\n                    \"links\": {\n                      \"type\": \"array\",\n                      \"items\": {\n                        \"type\": \"object\",\n                        \"properties\": {\n                          \"url\": {\n                            \"type\": \"string\"\n                          },\n                          \"title\": {\n                            \"type\": \"string\"\n                          },\n                          \"description\": {\n                            \"type\": \"string\"\n                          }\n                        },\n                        \"required\": [\n                          \"url\",\n                          \"title\",\n                          \"description\"\n                        ],\n                        \"additionalProperties\": false\n                      }\n                    },\n                    \"images\": {\n                      \"type\": \"array\",\n                      \"items\": {\n                        \"type\": \"object\",\n                        \"properties\": {\n                          \"url\": {\n                            \"type\": \"string\"\n                          },\n                          \"type\": {\n                            \"type\": \"string\"\n                          },\n                          \"alt\": {\n                            \"type\": \"string\"\n                          }\n                        },\n                        \"required\": [\n                          \"url\",\n                          \"type\",\n                          \"alt\"\n                        ],\n                        \"additionalProperties\": false\n                      }\n                    }\n                  },\n                  \"required\": [\n                    \"author\",\n                    \"text\",\n                    \"url\",\n                    \"links\",\n                    \"images\"\n                  ],\n                  \"additionalProperties\": false\n                },\n                \"has_media\": {\n                  \"type\": \"boolean\"\n                }\n              },\n              \"required\": [\n                \"id\",\n                \"url\",\n                \"author\",\n                \"text\",\n                \"created_at\",\n                \"metrics\",\n                \"links\",\n                \"images\",\n                \"has_media\"\n              ],\n              \"additionalProperties\": false\n            }\n          },\n          \"count\": {\n            \"type\": \"number\"\n          }\n        },\n        \"required\": [\n          \"candidates\",\n          \"count\"\n        ],\n        \"additionalProperties\": false\n      }\n    }\n  ]\n}",
+      "entryPointName": "content/functions/read.ts",
+      "entryPointUniqueId": "479a0e75-0278-49d4-9a98-cf21236ce8c6"
+    },
+    "locks": [],
+    "key": "ae4985ab-9425-46a6-ab87-2f1c2340dfd7",
+    "files": []
+  }
+}

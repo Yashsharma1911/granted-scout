@@ -1,0 +1,172 @@
+{
+  "version": "2.0",
+  "resources": [
+    {
+      "resource": "process",
+      "key": "3be999ea-3fc0-4f7f-880c-9506e5a7cbe9",
+      "id": "process3be999ea-3fc0-4f7f-880c-9506e5a7cbe9",
+      "value": {
+        "folderPath": {
+          "isExpression": false,
+          "displayName": "Folder path"
+        },
+        "name": {
+          "defaultValue": "CheckSetup",
+          "isExpression": false,
+          "displayName": "Process name"
+        }
+      },
+      "metadata": {
+        "ActivityName": "Publish to GitHub Pages",
+        "BindingsVersion": "2.2",
+        "DisplayLabel": "name",
+        "SolutionsSupport": "true",
+        "subType": "Function"
+      }
+    },
+    {
+      "resource": "process",
+      "key": "ae4985ab-9425-46a6-ab87-2f1c2340dfd7",
+      "id": "processae4985ab-9425-46a6-ab87-2f1c2340dfd7",
+      "value": {
+        "folderPath": {
+          "isExpression": false,
+          "displayName": "Folder path"
+        },
+        "name": {
+          "defaultValue": "XBookmarks",
+          "isExpression": false,
+          "displayName": "Process name"
+        }
+      },
+      "metadata": {
+        "ActivityName": "Publish to GitHub Pages",
+        "BindingsVersion": "2.2",
+        "DisplayLabel": "name",
+        "SolutionsSupport": "true",
+        "subType": "Function"
+      }
+    },
+    {
+      "resource": "process",
+      "key": "09a60dd7-0d7c-4efe-9cf3-c04d5e5b5ee5",
+      "id": "process09a60dd7-0d7c-4efe-9cf3-c04d5e5b5ee5",
+      "value": {
+        "folderPath": {
+          "isExpression": false,
+          "displayName": "Folder path"
+        },
+        "name": {
+          "defaultValue": "RecallIdeas",
+          "isExpression": false,
+          "displayName": "Process name"
+        }
+      },
+      "metadata": {
+        "ActivityName": "Publish to GitHub Pages",
+        "BindingsVersion": "2.2",
+        "DisplayLabel": "name",
+        "SolutionsSupport": "true",
+        "subType": "Function"
+      }
+    },
+    {
+      "resource": "process",
+      "key": "a14465c5-1d71-4fe4-9480-5d40124ab00b",
+      "id": "processa14465c5-1d71-4fe4-9480-5d40124ab00b",
+      "value": {
+        "folderPath": {
+          "isExpression": false,
+          "displayName": "Folder path"
+        },
+        "name": {
+          "defaultValue": "InvestorSignals",
+          "isExpression": false,
+          "displayName": "Process name"
+        }
+      },
+      "metadata": {
+        "ActivityName": "Publish to GitHub Pages",
+        "BindingsVersion": "2.2",
+        "DisplayLabel": "name",
+        "SolutionsSupport": "true",
+        "subType": "Function"
+      }
+    },
+    {
+      "resource": "process",
+      "key": "be6bfe20-78a1-4c39-a6cd-f921c7f19a91",
+      "id": "processbe6bfe20-78a1-4c39-a6cd-f921c7f19a91",
+      "value": {
+        "folderPath": {
+          "isExpression": false,
+          "displayName": "Folder path"
+        },
+        "name": {
+          "defaultValue": "PublishToGitHub",
+          "isExpression": false,
+          "displayName": "Process name"
+        }
+      },
+      "metadata": {
+        "ActivityName": "Publish to GitHub Pages",
+        "BindingsVersion": "2.2",
+        "DisplayLabel": "name",
+        "SolutionsSupport": "true",
+        "subType": "Function"
+      }
+    },
+    {
+      "resource": "connection",
+      "key": "21467b97-d819-4245-96df-2d3b848d4f2e",
+      "id": "connection21467b97-d819-4245-96df-2d3b848d4f2e",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "21467b97-d819-4245-96df-2d3b848d4f2e",
+          "isExpression": false,
+          "displayName": "uipath-google-gmail connection"
+        }
+      },
+      "metadata": {
+        "ActivityName": "Email morning brief",
+        "BindingsVersion": "2.2",
+        "DisplayLabel": "uipath-google-gmail connection",
+        "UseConnectionService": "true",
+        "Connector": "uipath-google-gmail"
+      }
+    },
+    {
+      "resource": "connection",
+      "key": "a279ad46-92d7-41ae-979c-7a4aac7c8497",
+      "id": "connectiona279ad46-92d7-41ae-979c-7a4aac7c8497",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "a279ad46-92d7-41ae-979c-7a4aac7c8497",
+          "isExpression": false,
+          "displayName": "uipath-uipath-airdk connection"
+        }
+      },
+      "metadata": {
+        "ActivityName": "Web Summary",
+        "BindingsVersion": "2.2",
+        "DisplayLabel": "uipath-uipath-airdk connection",
+        "UseConnectionService": "true",
+        "Connector": "uipath-uipath-airdk"
+      }
+    },
+    {
+      "resource": "TimeTrigger",
+      "key": "nightly",
+      "id": "TimeTrigger_nightly",
+      "value": {},
+      "metadata": {
+        "TimeZone": null,
+        "CronExpression": "0 30 20 1/1 * ? *",
+        "ActivityName": "Time Trigger",
+        "BindingsVersion": "2.2",
+        "DisplayLabel": "FullName",
+        "SolutionsSupport": "true"
+      }
+    }
+  ]
+}

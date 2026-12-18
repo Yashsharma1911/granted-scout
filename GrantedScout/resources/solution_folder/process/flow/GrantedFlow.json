@@ -1,0 +1,193 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "GrantedFlow",
+    "kind": "process",
+    "type": "flow",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "2ab661f9-ca84-4693-934f-bd22fadde555",
+    "isOverridable": true,
+    "dependencies": [
+      {
+        "kind": "package",
+        "name": "GrantedFlow"
+      }
+    ],
+    "runtimeDependencies": [
+      {
+        "bindingType": "process",
+        "bindingKey": "3be999ea-3fc0-4f7f-880c-9506e5a7cbe9",
+        "bindingValues": {
+          "folderPath": {
+            "defaultValue": "",
+            "isExpression": false
+          },
+          "name": {
+            "defaultValue": "CheckSetup",
+            "isExpression": false
+          }
+        },
+        "bindingMetadata": {
+          "activityName": "CheckSetup",
+          "bindingsVersion": "2.2",
+          "solutionsSupport": "true"
+        },
+        "resourceKind": "Process"
+      },
+      {
+        "bindingType": "process",
+        "bindingKey": "ae4985ab-9425-46a6-ab87-2f1c2340dfd7",
+        "bindingValues": {
+          "folderPath": {
+            "defaultValue": "",
+            "isExpression": false
+          },
+          "name": {
+            "defaultValue": "XBookmarks",
+            "isExpression": false
+          }
+        },
+        "bindingMetadata": {
+          "activityName": "XBookmarks",
+          "bindingsVersion": "2.2",
+          "solutionsSupport": "true"
+        },
+        "resourceKind": "Process"
+      },
+      {
+        "bindingType": "process",
+        "bindingKey": "09a60dd7-0d7c-4efe-9cf3-c04d5e5b5ee5",
+        "bindingValues": {
+          "folderPath": {
+            "defaultValue": "",
+            "isExpression": false
+          },
+          "name": {
+            "defaultValue": "RecallIdeas",
+            "isExpression": false
+          }
+        },
+        "bindingMetadata": {
+          "activityName": "RecallIdeas",
+          "bindingsVersion": "2.2",
+          "solutionsSupport": "true"
+        },
+        "resourceKind": "Process"
+      },
+      {
+        "bindingType": "process",
+        "bindingKey": "a14465c5-1d71-4fe4-9480-5d40124ab00b",
+        "bindingValues": {
+          "folderPath": {
+            "defaultValue": "",
+            "isExpression": false
+          },
+          "name": {
+            "defaultValue": "InvestorSignals",
+            "isExpression": false
+          }
+        },
+        "bindingMetadata": {
+          "activityName": "InvestorSignals",
+          "bindingsVersion": "2.2",
+          "solutionsSupport": "true"
+        },
+        "resourceKind": "Process"
+      },
+      {
+        "bindingType": "process",
+        "bindingKey": "be6bfe20-78a1-4c39-a6cd-f921c7f19a91",
+        "bindingValues": {
+          "folderPath": {
+            "defaultValue": "",
+            "isExpression": false
+          },
+          "name": {
+            "defaultValue": "PublishToGitHub",
+            "isExpression": false
+          }
+        },
+        "bindingMetadata": {
+          "activityName": "Publish to GitHub Pages",
+          "bindingsVersion": "2.2",
+          "solutionsSupport": "true"
+        },
+        "resourceKind": "Process"
+      },
+      {
+        "bindingType": "connection",
+        "bindingKey": "21467b97-d819-4245-96df-2d3b848d4f2e",
+        "bindingValues": {
+          "connectionId": {
+            "defaultValue": "21467b97-d819-4245-96df-2d3b848d4f2e",
+            "isExpression": false
+          }
+        },
+        "bindingMetadata": {
+          "activityName": "Email morning brief",
+          "bindingsVersion": "2.2",
+          "connector": "uipath-google-gmail",
+          "useConnectionService": "true"
+        },
+        "resourceKind": "Connection",
+        "resourceType": "uipath-google-gmail",
+        "resourceKey": "21467b97-d819-4245-96df-2d3b848d4f2e",
+        "resourceName": "Gmail",
+        "folderKey": "faa67267-474f-412b-8850-638cc4b85806"
+      },
+      {
+        "bindingType": "connection",
+        "bindingKey": "a279ad46-92d7-41ae-979c-7a4aac7c8497",
+        "bindingValues": {
+          "connectionId": {
+            "defaultValue": "a279ad46-92d7-41ae-979c-7a4aac7c8497",
+            "isExpression": false
+          }
+        },
+        "bindingMetadata": {
+          "activityName": "Web Summary",
+          "bindingsVersion": "2.2",
+          "connector": "uipath-uipath-airdk",
+          "useConnectionService": "true"
+        },
+        "resourceKind": "Connection",
+        "resourceType": "uipath-uipath-airdk",
+        "resourceKey": "a279ad46-92d7-41ae-979c-7a4aac7c8497",
+        "resourceName": "UiPath GenAI Activities",
+        "folderKey": "faa67267-474f-412b-8850-638cc4b85806"
+      },
+      {
+        "bindingType": "TimeTrigger",
+        "bindingKey": "nightly",
+        "bindingValues": {},
+        "bindingMetadata": {
+          "activityName": "Time Trigger",
+          "bindingsVersion": "2.2",
+          "solutionsSupport": "true"
+        },
+        "resourceKind": "TimeTrigger"
+      }
+    ],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "runtimeProfile": "Standard",
+      "type": "Flow",
+      "name": "GrantedFlow",
+      "package": {
+        "key": "1a42c12c-2f89-4f6c-acd3-ea334b8ad497"
+      },
+      "targetFrameworkValue": "Portable",
+      "retentionAction": "Delete",
+      "retentionPeriod": 30,
+      "staleRetentionAction": "Delete",
+      "staleRetentionPeriod": 180
+    },
+    "locks": [],
+    "key": "d4c0d5fb-6943-454a-a550-c876ad485240",
+    "files": []
+  }
+}

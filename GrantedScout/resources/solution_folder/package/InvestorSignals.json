@@ -1,0 +1,23 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "InvestorSignals",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "64d79a8e-1198-4606-a090-e6077163cc87",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "name": "InvestorSignals"
+    },
+    "locks": [],
+    "key": "84729ac0-3319-4616-bc0d-6eb055770d2e",
+    "files": []
+  }
+}

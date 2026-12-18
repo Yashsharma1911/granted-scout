@@ -1,0 +1,37 @@
+{
+  "DocVersion": "1.0.0",
+  "StudioMinVersion": "2025.10.0",
+  "SolutionId": "586a338b-a7ef-4ae3-8d19-08df35e18015",
+  "Projects": [
+    {
+      "Type": "Function",
+      "ProjectRelativePath": "XBookmarks/project.uiproj",
+      "Id": "d5038bd1-578a-4b03-ae2f-c3830cd7bc0a"
+    },
+    {
+      "Type": "Function",
+      "ProjectRelativePath": "RecallIdeas/project.uiproj",
+      "Id": "393bbd8d-f5c7-4718-a236-e8a58dfdb75c"
+    },
+    {
+      "Type": "Function",
+      "ProjectRelativePath": "InvestorSignals/project.uiproj",
+      "Id": "64d79a8e-1198-4606-a090-e6077163cc87"
+    },
+    {
+      "Type": "Function",
+      "ProjectRelativePath": "PublishToGitHub/project.uiproj",
+      "Id": "30563399-95d7-49c7-af24-98ed37dfd027"
+    },
+    {
+      "Type": "Function",
+      "ProjectRelativePath": "CheckSetup/project.uiproj",
+      "Id": "1ba8686b-113c-4496-a186-ea9743cbda5e"
+    },
+    {
+      "Type": "Flow",
+      "ProjectRelativePath": "GrantedFlow/project.uiproj",
+      "Id": "2ab661f9-ca84-4693-934f-bd22fadde555"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "$id": "entry-points.json",
+  "entryPoints": [
+    {
+      "filePath": "content/functions/signals.ts",
+      "uniqueId": "d083b63a-1c1e-44bb-876f-abf6155c90cb",
+      "type": "function",
+      "input": {
+        "type": "object",
+        "properties": {
+          "max_age_days": {
+            "type": "number"
+          }
+        },
+        "additionalProperties": false
+      },
+      "output": {
+        "type": "object",
+        "properties": {
+          "signals": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "firm": {
+                  "type": "string"
+                },
+                "collection": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "author": {
+                  "type": "string"
+                },
+                "summary": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string"
+                },
+                "date": {
+                  "type": "string"
+                },
+                "latest": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "firm",
+                "collection",
+                "title",
+                "author",
+                "summary",
+                "url",
+                "date",
+                "latest"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "digest": {
+            "type": "string"
+          },
+          "count": {
+            "type": "number"
+          },
+          "warning": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "signals",
+          "digest",
+          "count",
+          "warning"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

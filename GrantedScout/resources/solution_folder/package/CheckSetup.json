@@ -1,0 +1,23 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "CheckSetup",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "1ba8686b-113c-4496-a186-ea9743cbda5e",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "name": "CheckSetup"
+    },
+    "locks": [],
+    "key": "a05591ab-b405-4b0b-a2d7-e05417f038b4",
+    "files": []
+  }
+}

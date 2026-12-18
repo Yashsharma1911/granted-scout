@@ -1,0 +1,41 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "$id": "entry-points.json",
+  "entryPoints": [
+    {
+      "filePath": "content/functions/check.ts",
+      "uniqueId": "cb628dcd-be7e-4ded-8d18-1e97cf79c2a6",
+      "type": "function",
+      "input": {
+        "type": "object",
+        "properties": {
+          "check_x": {
+            "type": "boolean",
+            "default": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "output": {
+        "type": "object",
+        "properties": {
+          "email_to": {
+            "type": "string"
+          },
+          "library_url": {
+            "type": "string"
+          },
+          "catalog_mode": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "email_to",
+          "library_url",
+          "catalog_mode"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

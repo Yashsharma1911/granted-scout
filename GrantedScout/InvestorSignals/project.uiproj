@@ -1,0 +1,6 @@
+{
+  "ProjectType": "Function",
+  "Name": "InvestorSignals",
+  "Description": "Reads what YC and a16z say they want built, so the scouts aim where the demand is",
+  "MainFile": null
+}

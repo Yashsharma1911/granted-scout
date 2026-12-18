@@ -1,0 +1,80 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "$id": "entry-points.json",
+  "entryPoints": [
+    {
+      "filePath": "content/functions/recall.ts",
+      "uniqueId": "e32b230c-f728-47ea-9638-82f5d8f15628",
+      "type": "function",
+      "input": {
+        "type": "object",
+        "properties": {
+          "limit": {
+            "type": "number"
+          },
+          "assets_folder": {
+            "type": "string",
+            "default": ""
+          }
+        },
+        "additionalProperties": false
+      },
+      "output": {
+        "type": "object",
+        "properties": {
+          "past_ideas": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "short_name": {
+                  "type": "string"
+                },
+                "one_liner": {
+                  "type": "string"
+                },
+                "category": {
+                  "type": "string"
+                },
+                "date": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "short_name",
+                "one_liner",
+                "category",
+                "date"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "past_names": {
+            "type": "string"
+          },
+          "count": {
+            "type": "number"
+          },
+          "warning": {
+            "type": "string"
+          },
+          "profile": {
+            "type": "string"
+          },
+          "taste": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "past_ideas",
+          "past_names",
+          "count",
+          "warning",
+          "profile",
+          "taste"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

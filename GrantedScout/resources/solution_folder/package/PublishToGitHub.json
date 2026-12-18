@@ -1,0 +1,23 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "PublishToGitHub",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "30563399-95d7-49c7-af24-98ed37dfd027",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "name": "PublishToGitHub"
+    },
+    "locks": [],
+    "key": "0a618df4-e520-48ae-87bf-98843f485720",
+    "files": []
+  }
+}

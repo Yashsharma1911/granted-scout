@@ -1,0 +1,87 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "$id": "entry-points.json",
+  "entryPoints": [
+    {
+      "filePath": "content/functions/publish.ts",
+      "uniqueId": "1ace77e6-fa39-48fe-aa7d-f0e3d3fab01e",
+      "type": "function",
+      "input": {
+        "type": "object",
+        "properties": {
+          "html": {
+            "type": "string"
+          },
+          "tool_name": {
+            "type": "string"
+          },
+          "idea": {
+            "type": "object",
+            "additionalProperties": {}
+          },
+          "runner_up": {
+            "type": "object",
+            "additionalProperties": {}
+          },
+          "runner_html": {
+            "type": "string"
+          },
+          "runner_summary": {
+            "type": "string"
+          },
+          "run_mode": {
+            "type": "string"
+          },
+          "path_prefix": {
+            "type": "string"
+          },
+          "assets_folder": {
+            "type": "string",
+            "default": ""
+          }
+        },
+        "required": [
+          "html",
+          "tool_name"
+        ],
+        "additionalProperties": {}
+      },
+      "output": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string"
+          },
+          "commit_sha": {
+            "type": "string"
+          },
+          "id": {
+            "type": "string"
+          },
+          "catalog": {
+            "type": "string"
+          },
+          "runner_up_id": {
+            "type": "string"
+          },
+          "runner_up_url": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "url",
+          "path",
+          "commit_sha",
+          "id",
+          "catalog",
+          "runner_up_id",
+          "runner_up_url"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

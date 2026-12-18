@@ -1,0 +1,41 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "InvestorSignals",
+    "kind": "process",
+    "type": "function",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "64d79a8e-1198-4606-a090-e6077163cc87",
+    "isOverridable": true,
+    "dependencies": [
+      {
+        "kind": "package",
+        "name": "InvestorSignals"
+      }
+    ],
+    "runtimeDependencies": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "type": "Function",
+      "name": "InvestorSignals",
+      "package": {
+        "key": "84729ac0-3319-4616-bc0d-6eb055770d2e"
+      },
+      "targetFrameworkValue": "Portable",
+      "retentionAction": "Delete",
+      "retentionPeriod": 30,
+      "staleRetentionAction": "Delete",
+      "staleRetentionPeriod": 180,
+      "entryPoints": "{\n  \"$schema\": \"https://cloud.uipath.com/draft/2024-12/entry-point\",\n  \"$id\": \"entry-points.json\",\n  \"entryPoints\": [\n    {\n      \"filePath\": \"content/functions/signals.ts\",\n      \"uniqueId\": \"d083b63a-1c1e-44bb-876f-abf6155c90cb\",\n      \"type\": \"function\",\n      \"input\": {\n        \"type\": \"object\",\n        \"properties\": {\n          \"max_age_days\": {\n            \"type\": \"number\"\n          }\n        },\n        \"additionalProperties\": false\n      },\n      \"output\": {\n        \"type\": \"object\",\n        \"properties\": {\n          \"signals\": {\n            \"type\": \"array\",\n            \"items\": {\n              \"type\": \"object\",\n              \"properties\": {\n                \"firm\": {\n                  \"type\": \"string\"\n                },\n                \"collection\": {\n                  \"type\": \"string\"\n                },\n                \"title\": {\n                  \"type\": \"string\"\n                },\n                \"author\": {\n                  \"type\": \"string\"\n                },\n                \"summary\": {\n                  \"type\": \"string\"\n                },\n                \"url\": {\n                  \"type\": \"string\"\n                },\n                \"date\": {\n                  \"type\": \"string\"\n                },\n                \"latest\": {\n                  \"type\": \"boolean\"\n                }\n              },\n              \"required\": [\n                \"firm\",\n                \"collection\",\n                \"title\",\n                \"author\",\n                \"summary\",\n                \"url\",\n                \"date\",\n                \"latest\"\n              ],\n              \"additionalProperties\": false\n            }\n          },\n          \"digest\": {\n            \"type\": \"string\"\n          },\n          \"count\": {\n            \"type\": \"number\"\n          },\n          \"warning\": {\n            \"type\": \"string\"\n          }\n        },\n        \"required\": [\n          \"signals\",\n          \"digest\",\n          \"count\",\n          \"warning\"\n        ],\n        \"additionalProperties\": false\n      }\n    }\n  ]\n}",
+      "entryPointName": "content/functions/signals.ts",
+      "entryPointUniqueId": "d083b63a-1c1e-44bb-876f-abf6155c90cb"
+    },
+    "locks": [],
+    "key": "a14465c5-1d71-4fe4-9480-5d40124ab00b",
+    "files": []
+  }
+}

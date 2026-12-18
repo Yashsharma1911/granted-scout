@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+*.nupkg
+.uipath/
+# written by uip on every pack, per user and tenant
+userProfile/
+out/
+.DS_Store
+.flow-debug/

@@ -1,0 +1,23 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "RecallIdeas",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "393bbd8d-f5c7-4718-a236-e8a58dfdb75c",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "name": "RecallIdeas"
+    },
+    "locks": [],
+    "key": "de7ff33f-7d62-4f86-9c0f-5e1c23899e10",
+    "files": []
+  }
+}

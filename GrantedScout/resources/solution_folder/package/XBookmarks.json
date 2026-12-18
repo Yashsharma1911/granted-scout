@@ -1,0 +1,23 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "XBookmarks",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "d5038bd1-578a-4b03-ae2f-c3830cd7bc0a",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "name": "XBookmarks"
+    },
+    "locks": [],
+    "key": "21e0a458-cba4-4ff1-850c-dd53bf00b18d",
+    "files": []
+  }
+}

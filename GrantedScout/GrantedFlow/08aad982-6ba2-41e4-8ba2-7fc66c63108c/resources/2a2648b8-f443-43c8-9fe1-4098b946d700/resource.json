@@ -1,0 +1,155 @@
+{
+  "$resourceType": "tool",
+  "name": "Web Summary",
+  "description": "Generate AI-based summaries of web search results, synthesizing insights from multiple sources with citations.",
+  "location": "external",
+  "type": "integration",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "provider": {
+        "type": "string",
+        "title": "Search Engine",
+        "description": "The search engine to use.",
+        "enum": [
+          "Perplexity"
+        ],
+        "oneOf": [
+          {
+            "const": "Perplexity",
+            "title": "Perplexity"
+          }
+        ]
+      },
+      "query": {
+        "type": "string",
+        "title": "Search",
+        "description": "The natural language query to search the web for"
+      },
+      "X-Elements-Service-Profile": {
+        "type": "string",
+        "title": "Service profile",
+        "description": "Internal routing hint"
+      }
+    },
+    "required": [
+      "provider",
+      "query"
+    ]
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {
+      "response": {
+        "type": "string",
+        "title": "Search summary",
+        "description": "The summary of the web search results."
+      },
+      "citations[*]": {
+        "type": "array",
+        "title": "Citations",
+        "description": "URLs used to generate the search results",
+        "items": {
+          "type": "string"
+        }
+      }
+    },
+    "definitions": {}
+  },
+  "settings": {},
+  "properties": {
+    "toolPath": "/v1/webSummary",
+    "objectName": "v1::webSummary",
+    "toolDisplayName": "Web Summary",
+    "toolDescription": "Generate AI-based summaries of web search results, synthesizing insights from multiple sources with citations.",
+    "method": "POST",
+    "connection": {
+      "id": "a279ad46-92d7-41ae-979c-7a4aac7c8497",
+      "name": "UiPath GenAI Activities",
+      "elementInstanceId": 0,
+      "apiBaseUri": "",
+      "state": "enabled",
+      "isDefault": false,
+      "connector": {
+        "key": "uipath-uipath-airdk",
+        "name": "UiPath GenAI Activities",
+        "image": ""
+      },
+      "folder": {
+        "key": "faa67267-474f-412b-8850-638cc4b85806",
+        "path": ""
+      }
+    },
+    "parameters": [
+      {
+        "name": "provider",
+        "displayName": "Search Engine",
+        "type": "string",
+        "fieldLocation": "body",
+        "fieldVariant": "static",
+        "value": "Perplexity",
+        "description": "The search engine to use.",
+        "dynamic": false,
+        "position": "primary",
+        "sortOrder": 1,
+        "required": true,
+        "enumValues": [
+          {
+            "name": "Perplexity",
+            "value": "Perplexity"
+          }
+        ],
+        "loadReferenceOptionsByDefault": null,
+        "dynamicBehavior": [],
+        "reference": null,
+        "isCascading": false
+      },
+      {
+        "name": "query",
+        "displayName": "Search",
+        "type": "string",
+        "fieldLocation": "body",
+        "fieldVariant": "dynamic",
+        "value": "{{prompt: \"The natural language query to search the web for\"}}",
+        "description": "The natural language query to search the web for",
+        "dynamic": true,
+        "position": "primary",
+        "sortOrder": 2,
+        "required": true,
+        "enumValues": null,
+        "loadReferenceOptionsByDefault": null,
+        "dynamicBehavior": [],
+        "reference": null,
+        "isCascading": false
+      },
+      {
+        "name": "X-Elements-Service-Profile",
+        "displayName": "Service profile",
+        "type": "string",
+        "fieldLocation": "header",
+        "fieldVariant": "static",
+        "value": "high-capacity",
+        "description": "Internal routing hint",
+        "dynamic": false,
+        "position": "primary",
+        "sortOrder": 0,
+        "required": false,
+        "enumValues": null,
+        "loadReferenceOptionsByDefault": null,
+        "dynamicBehavior": [],
+        "reference": null,
+        "isCascading": false
+      }
+    ],
+    "bodyStructure": {
+      "contentType": "json"
+    }
+  },
+  "guardrail": {
+    "policies": []
+  },
+  "iconUrl": "https://cloud.uipath.com/92b5ee02-956e-4bc2-8316-108bbc56898a/studio_/typecache/icons/d93eefff0af32b964a4ce6fe3823de1d4c7ed71962c6f878520b57ebf8f4497a.svg",
+  "id": "2a2648b8-f443-43c8-9fe1-4098b946d700",
+  "isEnabled": true,
+  "canvasNodeId": "research1Tool"
+}

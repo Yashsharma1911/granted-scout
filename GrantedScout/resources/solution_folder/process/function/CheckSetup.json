@@ -1,0 +1,41 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "CheckSetup",
+    "kind": "process",
+    "type": "function",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "1ba8686b-113c-4496-a186-ea9743cbda5e",
+    "isOverridable": true,
+    "dependencies": [
+      {
+        "kind": "package",
+        "name": "CheckSetup"
+      }
+    ],
+    "runtimeDependencies": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "type": "Function",
+      "name": "CheckSetup",
+      "package": {
+        "key": "a05591ab-b405-4b0b-a2d7-e05417f038b4"
+      },
+      "targetFrameworkValue": "Portable",
+      "retentionAction": "Delete",
+      "retentionPeriod": 30,
+      "staleRetentionAction": "Delete",
+      "staleRetentionPeriod": 180,
+      "entryPoints": "{\n  \"$schema\": \"https://cloud.uipath.com/draft/2024-12/entry-point\",\n  \"$id\": \"entry-points.json\",\n  \"entryPoints\": [\n    {\n      \"filePath\": \"content/functions/check.ts\",\n      \"uniqueId\": \"cb628dcd-be7e-4ded-8d18-1e97cf79c2a6\",\n      \"type\": \"function\",\n      \"input\": {\n        \"type\": \"object\",\n        \"properties\": {\n          \"check_x\": {\n            \"type\": \"boolean\",\n            \"default\": false\n          }\n        },\n        \"additionalProperties\": false\n      },\n      \"output\": {\n        \"type\": \"object\",\n        \"properties\": {\n          \"email_to\": {\n            \"type\": \"string\"\n          },\n          \"library_url\": {\n            \"type\": \"string\"\n          },\n          \"catalog_mode\": {\n            \"type\": \"string\"\n          }\n        },\n        \"required\": [\n          \"email_to\",\n          \"library_url\",\n          \"catalog_mode\"\n        ],\n        \"additionalProperties\": false\n      }\n    }\n  ]\n}",
+      "entryPointName": "content/functions/check.ts",
+      "entryPointUniqueId": "cb628dcd-be7e-4ded-8d18-1e97cf79c2a6"
+    },
+    "locks": [],
+    "key": "3be999ea-3fc0-4f7f-880c-9506e5a7cbe9",
+    "files": []
+  }
+}

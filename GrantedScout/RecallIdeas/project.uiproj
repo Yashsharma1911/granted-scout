@@ -1,0 +1,6 @@
+{
+  "ProjectType": "Function",
+  "Name": "RecallIdeas",
+  "Description": "Lists the ideas already in the library so the scout does not repeat them",
+  "MainFile": null
+}
